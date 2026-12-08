@@ -1,0 +1,26 @@
+h1{
+    text-align: center;
+    color: brown;
+    font-size: xx-large;
+    font-family: "Chewy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.image-item{
+    height: 180px;
+    width: 250px;
+}
+
+.image-wrapper{
+    display: inline;
+}
+
+.menu-item{
+    display: inline-block;
+    /* Display: None hide elements and spaces
+       but visibility only hide elements 
+       not space*/
+   /* display: none;
+    visibility: hidden;*/
+}
