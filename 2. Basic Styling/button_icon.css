@@ -1,0 +1,33 @@
+button{
+    color: white;
+    padding: 8px 16px;
+    margin: 4px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-size: large;
+}
+
+#btn-facebook{
+    background-color: blue;
+}
+
+#btn-google{
+    background-color: orangered;
+}
+
+#btn-github{
+    background-color: black;
+}
+#btn-x{
+    background-color: lightskyblue;
+    color: black;
+    padding: 10px 20px;
+}
+#x-logo{
+    height: 14px;
+    width: 18px;
+}
+.icon{
+    padding-left: 4px;
+}
