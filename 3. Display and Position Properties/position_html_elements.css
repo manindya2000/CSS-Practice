@@ -3,7 +3,6 @@
   font-weight: 800;
   font-style: italic;
   margin:0;
-  display: inline-block;
   padding-right: 10px;
   color: brown;
   cursor: pointer;
@@ -13,10 +12,6 @@
     height:60px;
     width:40px;
     padding-right: 30px;
-}
-
-#logo{
-    display: inline-block;
 }
 
 #menu{
