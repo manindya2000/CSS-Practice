@@ -1,0 +1,31 @@
+#topbar{
+    background-color: lightblue;
+    padding: 24px 48px;
+}
+
+body{
+   margin: 0%;
+}
+
+.menu-item{
+    font-size: 30px;
+    margin-right: 30px;
+    color: black;
+    text-decoration: none;
+}
+
+.menu-item:link{
+    color: blue;
+}
+
+.menu-item:visited{
+    color: green;
+}
+
+.menu-item:hover{
+    color: red;
+}
+
+.menu-item:active{
+    color: purple;
+}

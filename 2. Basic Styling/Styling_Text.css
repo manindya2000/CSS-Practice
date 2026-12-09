@@ -1,0 +1,17 @@
+        #cover-pic{
+          width: 300px;
+          height: auto;
+        }
+
+        #about-us{
+          font-size: 48px; 
+          text-align: center;
+        }
+
+        .lorem-ipsum{
+            font-size: 24px; 
+            text-align: justify; 
+            line-height: 1.4; 
+            padding-left: 32px; 
+            padding-right: 32px;
+        }
