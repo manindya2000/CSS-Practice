@@ -1,0 +1,69 @@
+#logo-img{
+    height:60px;
+    width:80px;
+    display: float;
+}
+
+#menu{
+    align-content: center;
+    position: relative;
+    top:25px;
+    margin: 0;
+    float: right;
+}
+
+.menu-item{
+  font-family: "Sniglet", system-ui;
+  font-weight: 800;
+  font-style: italic;
+  margin:0;
+  padding-right: 10px;
+  color: brown;
+  cursor: pointer;
+}
+
+nav{
+    background-color: white;
+    position: sticky;
+    top:0;
+    border: 2px lightblue solid;
+    height: 60px;
+}
+
+#img1{
+    height:300px;
+    width:300px;
+    float: left;
+    margin: 10px;
+}
+
+#art-1{
+    font-size: 20px;
+    line-height: 1.4;
+    padding-bottom: 48px;
+    font-family: "Sniglet", system-ui;
+    font-weight: 800;
+    font-style: italic;
+    margin:0;
+    padding-right: 10px;
+    color: rgb(93, 42, 165);
+}
+
+#img2{
+    height:300px;
+    width:300px;
+    float: right;
+}
+
+#art-2{
+    font-size: 20px;
+    line-height: 1.4;
+    padding-bottom: 48px;
+    font-family: "Sniglet", system-ui;
+    font-weight: 800;
+    font-style: italic;
+    margin:0;
+    padding-right: 10px;
+    color: rgb(93, 42, 165);
+    
+}
