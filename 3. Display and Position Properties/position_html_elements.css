@@ -1,0 +1,28 @@
+.menu-item{
+  font-family: "Sniglet", system-ui;
+  font-weight: 800;
+  font-style: italic;
+  margin:0;
+  display: inline-block;
+  padding-right: 10px;
+  color: brown;
+  cursor: pointer;
+}
+
+#logo-img{
+    height:60px;
+    width:40px;
+    padding-right: 30px;
+}
+
+#logo{
+    display: inline-block;
+}
+
+#menu{
+    align-content: center;
+}
+
+nav{
+    display: flex;
+}
