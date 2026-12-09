@@ -69,5 +69,5 @@ background-color: blueviolet;
     /*position: relative;
     right: -20px;*/
     position: absolute;
-    top:1px;
+    z-index: 10;
 }
