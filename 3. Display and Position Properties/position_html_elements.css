@@ -1,3 +1,6 @@
+body{
+    margin: 0;
+}
 .menu-item{
   font-family: "Sniglet", system-ui;
   font-weight: 800;
@@ -6,6 +9,9 @@
   padding-right: 10px;
   color: brown;
   cursor: pointer;
+  position: relative;
+  top:-40px;
+  right: -60px
 }
 
 #logo-img{
@@ -13,11 +19,52 @@
     width:40px;
     padding-right: 30px;
 }
-
+/*
 #menu{
     align-content: center;
+    position: relative;
+    top: 10px;
+}*/
+
+/*nav{
+    display: flex;
+
+}*/
+#topbar{
+    height: 60px;
+    position: sticky;
+    top:0;
+    background-color: white;
 }
 
-nav{
+#main-section{
+    height: 840px;
+    background-color: lightblue;
+}
+
+#footer-section{
+   background-color:beige;
+   height: 60px;
+   align-content: center;
+}
+
+#copyright{
+    text-align:center;
+    justify-content:center;
     display: flex;
+}
+
+#wrapper{
+padding-top: 200px;
+background-color: blueviolet;
+    width: 300px;
+    height:300px;
+}
+#bus-img{
+    width: 300px;
+    height:300px;
+    background-color: lightcoral;
+    /*position:static*/
+    /*position: relative;
+    right: -20px;*/
 }
