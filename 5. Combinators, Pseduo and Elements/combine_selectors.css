@@ -4,3 +4,10 @@ h1{
     font-size: 24px;
     font-style: italic;
 }
+
+article > p{
+    text-align: justify;
+    color: blue;
+    font-size: 24px;
+    font-style: italic;
+}
