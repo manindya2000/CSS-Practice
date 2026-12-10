@@ -20,5 +20,10 @@ div + p{
 
 /*General Selector - After Div ends all p under same parent*/
 div ~ p{
- color:rgb(124, 7, 140)
+ color:rgb(139, 20, 48)
+}
+
+/* Child Selector */
+div>p{
+color: rgb(216, 118, 118);
 }
