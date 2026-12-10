@@ -5,9 +5,20 @@ h1{
     font-style: italic;
 }
 
+/* Child Selector */
 article > p{
     text-align: justify;
     color: blue;
     font-size: 24px;
     font-style: italic;
+}
+
+/*Adjcent Selector - After Div ends there is first P selector*/
+div + p{
+ color: rgb(159, 94, 220);
+}
+
+/*General Selector - After Div ends all p under same parent*/
+div ~ p{
+ color:rgb(124, 7, 140)
 }
