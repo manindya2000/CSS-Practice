@@ -1,0 +1,16 @@
+#div-1{
+    height:300px;
+    width:300px;
+    font-size: 24px;
+    background-color: lightcoral;
+}
+
+#div-2{
+    height:300px;
+    width:300px;
+    font-size: 24px;
+    background-color: burlywood;
+    margin-top:24px;
+    box-sizing:border-box;
+    padding:24px
+}
