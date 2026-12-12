@@ -1,0 +1,31 @@
+h1{
+    text-align: center;
+    color: brown;
+    font-size: 24px;
+    font-style: italic;
+}
+
+/* Select first type of occurance of the child*/
+article>p:first-of-type{
+    color: blue;
+}
+
+/* Select last type of occurance of the child*/
+article>p:last-of-type{
+    color: violet;
+}
+
+/* Select Second of type Paragraph of occurance of the child*/
+article>p:nth-of-type(2){
+    color:aquamarine;
+}
+
+/* Select Second last of type Paragraph of occurance of the child*/
+article>p:nth-last-of-type(2){
+    color:brown;
+}
+
+/* Select first type of occurance of the child*/
+article>p:first-child{
+    color:chocolate;
+}
