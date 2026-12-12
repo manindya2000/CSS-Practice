@@ -1,0 +1,57 @@
+h1{
+    text-align: center;
+    color: brown;
+    font-size: 24px;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+/* First line of the Child Selector*/
+article>p::first-line{
+ letter-spacing: 1px;
+ color: blue;
+}
+
+/* First letter of the Child Selector*/
+article>p::first-letter{
+ letter-spacing: 1px;
+ color: lightcoral;
+ font-size: 36px;
+}
+
+/* Sytle for all selected Child Selector*/
+article>p::selection{
+background-color: crimson;
+color: black;
+}
+
+/* Sytle for all selected Child Selector*/
+article::selection{
+background-color:lightsalmon;
+color: black;
+}
+
+/* Before & After pseduo elements*/
+article>p::before{
+    content: "'";
+    color: brown;
+    font-size: 28px;
+}
+
+article>p::after{
+    content: "'";
+    color: brown;
+    font-size: 28px;
+}
+
+/* Before & After pseduo elements with images*/
+/*
+article>p::before{
+    content:url("https://media.istockphoto.com/id/1474792234/vector/single-emoji-icon-fun-icon-emoticon.jpg?s=612x612&w=0&k=20&c=ziGtyOvc67rix0UK2a0ln37KfBXe7knFzY635kKJPyE=");
+    color: brown;
+}
+
+article>p::after{
+    content:url("/CSS-Practice/3.\ Display\ and\ Position\ Properties/Logo_Anindya.jpg");
+    color: brown;
+}*/
