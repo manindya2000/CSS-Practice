@@ -1,0 +1,40 @@
+h1{
+    color:black;
+    font-size:48px;
+    margin-top: 300px;
+    margin-left: 20px;
+
+}
+
+h3{
+     margin-left: 50px;
+}
+
+nav{
+    height: 60px;
+    background-color: beige;
+    border-radius: 2px;
+    box-sizing:content-box;
+    text-align: center;
+    margin: 0;
+    align-content: center;
+    border: 1px solid burlywood;
+    box-shadow: 4px 4px 8px burlywood;
+}
+
+body{
+    margin: 0;
+    background-color: lightgoldenrodyellow;
+    background-image: url("https://img.magnific.com/free-photo/woman-taking-photo-by-retro-camera_329181-124.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    /*to cover the background full screen*/
+    background-size: cover;
+}
+
+span{
+    padding: 4px;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: bold;
+    cursor: pointer;
+}
