@@ -27,7 +27,7 @@ h1{
 }
 
 .menu-item{
-     color: black;
+    color: black;
     font-size: 16px;
     font-weight:bold;
     font-style: oblique;
@@ -53,15 +53,17 @@ background-color: rgb(226, 232, 234);
 }
 section{
     box-shadow: 2px 2px 8px whitesmoke;
-    width: 800px;
+    width: 50%;
     margin-left: 200px;
     text-align: justify;
     background-color: white;
-    padding: 16px 16px;
+    padding: 16px 24px;
     box-sizing: border-box;
     border: 1px solid rgb(228, 218, 218);
     display: inline-block;
-    width: 50%;
+    min-height: 1083px;
+    margin-right: 16px;
+   
 }
 #nav-wrapper{
     position: relative;
@@ -71,4 +73,62 @@ section{
 aside{
     display: inline-block;
     width: 30%;
+    box-sizing: border-box;
+    padding: 16px 16px;
+    text-align: justify;
+    vertical-align: top;
+    background-color: white;
+    box-shadow: 2px 2px 8px whitesmoke;
+    height: 1159px;
+}
+
+.place-wrapper{
+    width:100%;
+    text-align: center;
+    font-weight: bolder;
+    border-bottom: 1px solid rgb(194, 193, 193);
+    margin-top: 16px;
+}
+
+.place-wrapper img{
+    width:100%;
+}
+
+.place-wrapper:last-of-type{
+    border-bottom: none;
+}
+
+@media screen and (max-width:768px){
+    section{
+    width: 90%;
+    display: block;
+    margin: 0 auto;
+    padding:2%;
+    font-size: 12px;
+}
+
+aside{
+    display: block;
+    width: 90%;
+    margin: 0 auto;
+}
+nav{
+    text-align: center;
+}
+#logo{
+    width: 100%;
+    display: block;
+    text-align: center;
+    padding-left: 0;
+    font-size: 18px;
+}
+
+main{
+
+    background-color: rgb(226, 232, 234);
+    width: 100%;
+}
+.menu-item{
+    font-size: 12px;
+}
 }
