@@ -1,0 +1,32 @@
+div{
+    height: 300px;
+    width: 300px;
+    margin: 48px;
+    border: 1px solid black;
+    /*animation properties*/
+    animation-name: pulse;
+    animation-duration: 3s;
+    /*animation-iteration-count: infinite;
+    animation-direction:alternate;*/
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: forwards;
+   /* animation: name duration timing-function delay iteration-count direction fill-mode;*/
+
+}
+
+div:hover{
+    animation-play-state: paused;
+}
+
+@keyframes pulse {
+    
+    0%{
+        background-color: lightblue;
+        transform: rotateZ(0deg);
+    }
+
+    100%{
+        background-color: lightcoral;
+        transform: rotateZ(180deg);
+    }
+}
