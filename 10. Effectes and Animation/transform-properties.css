@@ -1,0 +1,37 @@
+#div1{
+    height:300px;
+    width:300px;
+    background-color: lightblue;
+    margin: 100px auto;
+    /*transform-property*/
+    transform: translate(500px,200px);
+}
+
+#div2{
+    height:300px;
+    width:300px;
+    background-color: lightblue;
+    margin: 100px auto;
+    /*transform-property*/
+    transform: rotatex(45deg);
+    transform: rotatey(45deg);
+    transform: rotatez(45deg);
+}
+
+#div3{
+    height:300px;
+    width:300px;
+    background-color: lightblue;
+    margin: 100px auto;
+    /*transform-property*/
+    transform: scale(0.2,0.3);
+}
+
+#div4{
+    height:300px;
+    width:300px;
+    background-color: lightblue;
+    margin: 100px auto;
+    /*transform-property*/
+    transform: skew(45deg);
+}
