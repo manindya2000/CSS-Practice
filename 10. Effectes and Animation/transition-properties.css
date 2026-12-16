@@ -1,0 +1,23 @@
+div{
+   width:300px;
+    height:300px;
+    margin: 60px; 
+    transition-property: background-color;
+    /*transition properties
+    transition-duration: 3s;
+    transition-timing-function: ease-in-out;
+    background-color: lightblue;*/
+    /*transition properties shorthand*/
+    transition:background-color 3s ease-in-out,
+    border-radius 3s ease-out;
+    background-color: lightblue;
+}
+#div1:hover{
+   background-color: coral;
+   border-radius: 150px;
+}
+
+#div2:hover{
+   background-color: bisque;
+   border-radius: 150px;
+}
