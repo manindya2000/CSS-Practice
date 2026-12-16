@@ -1,0 +1,27 @@
+body{
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/001/230/547/small/green-grassy-field-with-blue-sky.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+img{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    bottom: 24px;
+    left:50%;
+    transform: translateX(-50%);
+    animation: fly 5s ease-in-out infinite alternate forwards ;
+}
+
+@keyframes fly {
+    0%{
+    left:50%;
+    transform: translateX(-50%);
+    }
+
+    100%{
+        left:50%;
+        transform: translate(-50%,-100vh);
+    }
+}
