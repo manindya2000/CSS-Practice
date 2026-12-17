@@ -1,0 +1,46 @@
+body{
+    margin: 0;
+    background-color: black;
+}
+
+h1{
+    color: white;
+    font-size: 60px;
+    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    letter-spacing: 8px;
+}
+
+#grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+   /* grid-gap: 16px;*/
+    row-gap: 32px;
+    column-gap: 2px;
+    justify-content: space-evenly;
+}
+
+.movie-poster{
+    width: 100%;
+    box-sizing: border-box;
+    height:320px;
+    object-fit: cover;
+}
+
+@media (max-width:900px) {
+    #grid-container{
+    grid-template-columns: auto auto;
+}
+}
+
+@media (max-width:400px) {
+    #grid-container{
+    grid-template-columns: auto;
+    justify-content: space-evenly;
+    margin: 0 8px;
+}
+.movie-poster{
+    height:auto;
+}
+}
